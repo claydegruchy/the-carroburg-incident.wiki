@@ -102,7 +102,7 @@ These are events that happened but I don't remember where they fit in.
 	- Wants his older brothers political responsabilities
 	- Has a mutation, skin breaking out in scales here and there. One extra large scaled arm growing from his armpit, tipped with foot long claws.
 	- **Killed by Mandred Woodlen, infront of a small crowd in The Three Pubs.**
-	- **Died of a stab to the head after being shot**
+	- **Died of a handgun shot to the sholder followed by a dagger though the eye socket**
 - Oscar von Valtbliz
 	- Easy and relaxed - Wears a prominent necklace of the twin tailed comet - Large, wide, square jaw
 	- Head of the von Valtbliz family, prime aid to the Graf of Carroburg
