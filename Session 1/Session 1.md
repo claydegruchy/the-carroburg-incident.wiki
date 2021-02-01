@@ -55,10 +55,10 @@ It also seems that the gangs were responsabile for the ship explosion, and that 
 You shoot around thoughts about what you'll do now. Mandred has a cart that needs returning, perhaps you could all go together? 
 
 # Gossip
-## Free knowledge - Everyone knows this
+## Free knowledge
 - Its winter. Rope and flax industry is big. Farming is not happening. Lots of people spending time in the cities.
 
-## Gossip learned:
+## Gossip earned
 - The Rieksguard has been summoned for war in Hochland. Apparently the elector count of Hochland has failed to keep the beastman of the woods under control and now they mass as an army. 
 - Guards are low as a large battle in Hochland has drawn the towns most famous fighters, the Carroburg Longswords, away. This has lead to a rise in crime
 - The docks are espectally unguarded as the owners dont care based on events below.
