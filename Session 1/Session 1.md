@@ -58,6 +58,7 @@ You shoot around thoughts about what you'll do now. Mandred has a cart that need
 
 ## Other events
 These are events that happened but I don't remember where they fit in.
+- None!
 
 
 # Gossip
@@ -96,12 +97,12 @@ These are events that happened but I don't remember where they fit in.
 	- Speaks little Reikspiel, prefers Orgish or Mootish 
 	- Quite good at cards, but not as good as Karl
 	- Bodyguard of Esme and bouncer for the Pointed Anchor
-- Jarome von Valtbliz - *Dead*
+- Jarome von Valtbliz - **Dead**
 	- Arrogant and very agressive - Wears heavy makeup - Large, wide, square jaw 
 	- Wants his older brothers political responsabilities
 	- Has a mutation, skin breaking out in scales here and there. One extra large scaled arm growing from his armpit, tipped with foot long claws.
-	- *Killed by Mandred Woodlen, infront of a small crowd in The Three Pubs.*
-	- *Died of a stab to the head after being shot*
+	- **Killed by Mandred Woodlen, infront of a small crowd in The Three Pubs.**
+	- **Died of a stab to the head after being shot**
 - Oscar von Valtbliz
 	- Easy and relaxed - Wears a prominent necklace of the twin tailed comet - Large, wide, square jaw
 	- Head of the von Valtbliz family, prime aid to the Graf of Carroburg
