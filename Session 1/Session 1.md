@@ -21,7 +21,9 @@ You made the most of the money given as well, heading to a variety of drinking p
 
 You try to visit some very closed seedy bars and are denied and end up going to a rich mans bar (with a little of Karls way with words explaining away your shabby atire to the armed bouncers outside, with a little help from Meik). Once inside, young man puts you in touch with one Jarome von Valtbliz, who has some family trouble that he'd like disposible assistance with, and writes you a note of when and where to meet. Karl attempts to get some information out of some nearby folks (very successfully) and makes a friend or two without event cheating anyone, while Meik and Mandred get to know each other. Helpfully, the young man who introduced you also covers your drinks for the evening, preventing you from finding out if the bouncers outside know how to use their swords.
 
-After dealing with a hangover and a "cheated" Ogre, you rush to Jaromes house to find a very unpleasent man (with a taste for young house maids), though perhaps he just likes people to arrive on time to their appointments (you are at least an hour late). Arrogant and agressive and caked with makeup, he tells the aprty that he is jealious of his brother's (Lord Oscar) success, and wishes for his place at the right hand of Wulfram von Todbringer. Hes not interested in details, and just wants it done.
+After dealing with a hangover and a "cheated" Ogre, you head out into the town. On the way, Karl enters the The Drowned Rat in Docksward, dispite not having been invited and having stabbed one of the Pikes. Runs out being chased by several angry, tattooed thugs. Loses favorite deck of cards, but luckily not an arm.
+
+Eventually you make your way to Jaromes house to find a very unpleasent man (with a taste for young house maids), though perhaps he just likes people to arrive on time to their appointments (you are at least an hour late). Arrogant and agressive and caked with makeup, he tells the aprty that he is jealious of his brother's (Lord Oscar) success, and wishes for his place at the right hand of Wulfram von Todbringer. Hes not interested in details, and just wants it done.
 
 Calling on Karl's connection from the past, you meets up with Ecchart Fuchs (borther of Karls household maid, Emilia Fuchs). He tells you some interesting info of the von Valtbliz family, including the location of the von Valtbliz Manor.
 
@@ -53,6 +55,10 @@ Lord Oscar is struck by the proceedings, and in a state of shock. He rewards you
 It also seems that the gangs were responsabile for the ship explosion, and that the detonated ship won't have anything to do with the Hooks (the ship is merely called The Hook), and is carrying linen for bandages and other medical supplies for the fight in Hochland against the beastmen. This does not bode well for the Blackpikes.
 
 You shoot around thoughts about what you'll do now. Mandred has a cart that needs returning, perhaps you could all go together? 
+
+## Other events
+These are events that happened but I don't remember where they fit in.
+
 
 # Gossip
 ## Free knowledge
