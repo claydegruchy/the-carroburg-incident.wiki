@@ -3,7 +3,7 @@
 - Karl Meyer
 - Meik Strangmoore
 
-# Events
+# Story
 You all awaken in an Inn, hungover as all hell. You have no memory of the preceeding day. You go down stairs, take food from the kind but stern Esme (who seems to be the halfling tavern keep of the Pointed Anchor) and, after a rocky attempt at plicating an annoyed ogre, begin to recollect the previous days events.
 
 You're in the town of Carroburg, you arrived yesterday. You all met during the afternoon, when a fight broke out in an allyway between two men (possibily a robbery), though you dont remember what they were fighting over. You all fought a fistfight with them. 
@@ -48,15 +48,17 @@ The next evening, on arrival, Lord Oscar is shocked at his brothers appearance, 
 
 With a miraculous deflection, Karl manages to avoid being skewered by the foot long claw and Meiks stabs bounce off the Jarome-things scaled skin, Mandred puts his solid skills as a rough and tumble coachman to use, with a powerful handgun shot though the beasts twin shoulder, followed by a dagger though the eye and into the brain of the noble-turned-creature. Meik makes sure the beast is dead with a cut from shoulder to liver. 
 
-Lord Oscar is struck by the proceedings, and in a state of shock. He rewards you with a 1 gold bond to the Nuln Armory, a business concern he is involved with in Nuln. Karl smartly convinces the socked nobel that he already handed over the necklace to the Jarome, which he sadly accepts. In time, Jaromes lodging in the Docksward will be searched, hopefully it will be found there.
+Lord Oscar is struck by the proceedings, and in a state of shock. He rewards you with a 1 gold bond to the Nuln Armory, a business concern he is involved with in Nuln. Karl smartly convinces the socked nobel that he already handed over the necklace to the Jarome, which he sadly accepts. In time, Jaromes lodging in the Docksward will be searched, hopefully it will be found there. 
+
+It also seems that the gangs were responsabile for the ship explosion, and that the detonated ship won't have anything to do with the Hooks (the ship is merely called The Hook), and is carrying linen for bandages and other medical supplies for the fight in Hochland against the beastmen. This does not bode well for the Blackpikes.
 
 You shoot around thoughts about what you'll do now. Mandred has a cart that needs returning, perhaps you could all go together? 
 
 # Gossip
-## Free knowledge
+## Free knowledge - Everyone knows this
 - Its winter. Rope and flax industry is big. Farming is not happening. Lots of people spending time in the cities.
 
-## Gossip:
+## Gossip learned:
 - The Rieksguard has been summoned for war in Hochland. Apparently the elector count of Hochland has failed to keep the beastman of the woods under control and now they mass as an army. 
 - Guards are low as a large battle in Hochland has drawn the towns most famous fighters, the Carroburg Longswords, away. This has lead to a rise in crime
 - The docks are espectally unguarded as the owners dont care based on events below.
