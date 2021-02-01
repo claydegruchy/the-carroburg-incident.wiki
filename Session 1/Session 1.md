@@ -1,4 +1,4 @@
-# Players
+# Characters
 - Mandred Woodlan
 - Karl Meyer
 - Meik Strangmoore
