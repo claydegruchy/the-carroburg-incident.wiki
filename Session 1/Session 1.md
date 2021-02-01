@@ -1,3 +1,8 @@
+# Players
+- Mandred Woodlan
+- Karl Meyer
+- Meik Strangmoore
+
 # Events
 You all awaken in an Inn, hungover as all hell. You have no memory of the preceeding day. You go down stairs, take food from the kind but stern Esme (who seems to be the halfling tavern keep of the Pointed Anchor) and, after a rocky attempt at plicating an annoyed ogre, begin to recollect the previous days events.
 
@@ -73,3 +78,23 @@ You shoot around thoughts about what you'll do now. Mandred has a cart that need
  	- Residance of Oscar von Valtbliz
  - Seacast - Docksward
  	- Residance of Jarome von Valtbliz
+
+# People
+- Esme (Esmerelda) Rumster - Halfling - Older
+	- Owner of the Pointed Anchor
+	- Friendly mother Hen, but does not take shit 
+	- Irish accent, lots of jewlery, long brown hair kept in a bun/hat.
+- Gru-Gaf - Ogre - Probably quite old
+	- Speaks little Reikspiel, prefers Orgish or Mootish 
+	- Quite good at cards, but not as good as Karl
+	- Bodyguard of Esme and bouncer for the Pointed Anchor
+- Jarome von Valtbliz - *Dead*
+	- Arrogant and agressive - Wears heavy makeup - Large, wide, square jaw 
+	- Wants his older brothers political responsabilities
+	- Has a mutation, skin breaking out in scales here and there. One extra large scaled arm growing from his armpit.
+	- *Died of a stab to the head after being shot*
+- Oscar von Valtbliz
+	- Easy and relaxed - Wears a prominent necklace of the twin tailed comet - Large, wide, square jaw
+	- Head of the von Valtbliz family, prime aid to the Graf of Carroburg
+- Ecchart Fuchs
+	- Brother of Emilia Fuchs, Karl's family maid
