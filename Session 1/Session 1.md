@@ -54,7 +54,7 @@ While making your way back to the Manor, the village is rocked by a massive expl
 
 The next evening, on arrival, Lord Oscar is shocked at his brothers appearance, having not seen him for 2 years dispite living in the same city. He asks the party to get the ball rolling. Jarome erupts, throwing a table over the room, implaing one of Lord Oscars guards. It seems his state of mind is as twisted as his body, with scales and claws under his makeup. 
 
-With a miraculous deflection, Karl manages to avoid being skewered by the foot long claw and Meiks stabs bounce off the Jarome-things scaled skin, Mandred puts his solid skills as a rough and tumble coachman to use, with a powerful handgun shot though the beasts twin shoulder, followed by a dagger though the eye and into the brain of the noble-turned-creature. Meik makes sure the beast is dead with a cut from shoulder to liver. 
+With a miraculous deflection, Karl manages to avoid being skewered by the 12cm long claw and Meiks stabs bounce off the Jarome-things scaled skin, Mandred puts his solid skills as a rough and tumble coachman to use, with a powerful handgun shot though the beasts twin shoulder, followed by a dagger though the eye and into the brain of the noble-turned-creature. Meik makes sure the beast is dead with a cut from shoulder to liver. 
 
 Lord Oscar is struck by the proceedings, and in a state of shock. He rewards you with a 1 gold bond to the Nuln Armory, a business concern he is involved with in Nuln. Karl smartly convinces the socked nobel that he already handed over the necklace to the Jarome, which he sadly accepts. In time, Jaromes lodging in the Docksward will be searched, hopefully it will be found there. 
 
@@ -106,7 +106,7 @@ These are events that happened but I don't remember where they fit in.
 - Jarome von Valtbliz - **Dead**
 	- Arrogant and very agressive - Wears heavy makeup - Large, wide, square jaw 
 	- Wants his older brothers political responsabilities
-	- Has a mutation, skin breaking out in scales here and there. One extra large scaled arm growing from his armpit, tipped with foot long claws.
+	- Has a mutation, skin breaking out in scales here and there. One extra large scaled arm growing from his armpit, tipped with 12cm long claws.
 	- **Killed by Mandred Woodlen, infront of a small crowd in The Three Pubs.**
 	- **Died of a handgun shot to the sholder followed by a dagger though the eye socket**
 - Oscar von Valtbliz
@@ -114,3 +114,50 @@ These are events that happened but I don't remember where they fit in.
 	- Head of the von Valtbliz family, prime aid to the Graf of Carroburg
 - Ecchart Fuchs
 	- Brother of Emilia Fuchs, Karl's family maid
+
+<!-- # Post session feedback
+### RAS
+1. What went well? What did you enjoy and fun, interesterting, or engaging? 
+	likes the rolling
+	lieks the combat
+	likes the unravveling of the story, getting to know jerome+his downfalls
+	liked the misteps and the sidestoryies
+1. What didn't go so well? What did you enjoy less or find less fun, uninteresting or boring?
+	way too long, WAY
+	the wandering around without a clear goal, little too sandboxy
+	more challange and difficulty, things can fail as long as things are happening
+	its difficult to argue and make in chracter points when you dont know much about the universe. needs more flex there
+	took too fucking long
+1. What sort of situations would you like to do more of in future sessions?
+	random street fight was fun, combat was enjoyable
+	more random shit, or events
+1. What themes did you enjoy from this session? 
+	the political parts were fun, all of it was quite good. none of it was bad.
+	wants to evolve the chracter further, wants to add extra sruff to the chracter, wants extra tit bits or moments that coudl be useful
+		like seccondary professions 
+
+### Catt
+1. What went well? What did you enjoy and fun, interesterting, or engaging? 
+	much more fun to play with others and bounce off them
+	liked the humor
+	liked exploring how my chracter would act in given situations
+	liked not getting shrek by baddies unlike the previous session, liked being the one kicking ass instead
+1. What didn't go so well? What did you enjoy less or find less fun, uninteresting or boring?
+	way too long, WAY. sessions almost need save points, ie places to end easily
+	toward the end, it felt like we had to act in ways tht our chracters wouldnt
+		explaining to jarome why he should go to the bar
+		having to lead the convo with jarome, which didnt make sense givent hat were hirlings and oscar should really have taken the lead
+1. What sort of situations would you like to do more of in future sessions?
+	liked the sneaky subterfuge
+	liked that there were a lot of options to take the story in
+	while the mechanics are a bit clunky, quite enjoyed the ground level commat, ie punching guys in a alley
+	liked the false starts (ie the taking the message to the graf), would have been good if the thread had gone on further
+1. What themes did you enjoy from this session? 
+	enjoy the down to earth stuff, not just goingt to bars (though that was enjoyed also)
+	not a big fan of the idea of investing and finding things that are epic and big, or otherwise world changing
+	not a big fan of chaos, a little too higher concept for the ground level play. feels pigshitted. 
+	chaos (ie cults) can work as a massive overarching plot that covers evertthing, but not on ground level
+	would like to see more crimes and capers, either doing or solving. also likes variety
+	-->
+
+
