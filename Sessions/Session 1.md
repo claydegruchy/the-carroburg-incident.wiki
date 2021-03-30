@@ -158,6 +158,26 @@ These are events that happened but I don't remember where they fit in.
 	not a big fan of chaos, a little too higher concept for the ground level play. feels pigshitted. 
 	chaos (ie cults) can work as a massive overarching plot that covers evertthing, but not on ground level
 	would like to see more crimes and capers, either doing or solving. also likes variety
+
+
+### Gustav
+1. What went well? What did you enjoy and fun, interesterting, or engaging? 
+	like the unpredictability of the story, liked the variety of the differnt threads
+	likes the way the town is split and distinct, how the different areas were very differnt
+	enjoyed the combat quite a bit, would like to use our skills a little more
+1. What didn't go so well? What did you enjoy less or find less fun, uninteresting or boring?
+	way too long, WAY. sessions almost need save points, ie places to end easily
+	the solo parts are hard, finding menial stuff to do is hard. ie, finding things to do while another player is doing something particular to move the story
+		ie, what are things that i could be doing that could be good for my char or make sense, but that dont take the limeloight.
+		more guidance on what CAN be done while not taking part in the main story.
+	it would be good to know what sorts of things are factored into combat or scinarios.
+	make everyone use their specalties more often, perhaps more background chars?
+1. What sort of situations would you like to do more of in future sessions?
+	sealth was good but make it harder, make the stakes higher but more difficult to get. ie, what if we had to get rid fo the staff of a house to get into it.
+1. What themes did you enjoy from this session? 
+	more witch huntery, more staff of the cities, ie the officals and guards. 
+	more 'picking a side', where there are consequences and befits, ie helping the guards may make them easier on you.
+	the 'anyone is under suspicon' is intersted. witch hunters are assholes, but can be good friends. 
+	more warhammery? warhammer has a lot of itneresting things, more flavour is nice.
+
 	-->
-
-
